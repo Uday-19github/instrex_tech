@@ -66,11 +66,11 @@ function Connect() {
               <SectionRule>Get in touch</SectionRule>
             </Reveal>
 
-            <div className="grid items-stretch gap-5 md:grid-cols-[0.9fr_1.1fr] md:gap-6">
-              <Reveal className="flex h-full flex-col gap-5">
+            <div className="grid items-stretch gap-4 sm:gap-5 md:grid-cols-[0.9fr_1.1fr] md:gap-6">
+              <Reveal className="flex h-full flex-col gap-4 sm:flex-row sm:gap-5 md:flex-col">
                 <a
                   href="tel:+917011845620"
-                  className="group relative flex flex-1 flex-col border border-hairline bg-background/40 p-6 transition-colors hover:border-gold/40 md:p-7 dark:bg-card/40"
+                  className="group relative flex flex-1 flex-col border border-hairline bg-background/40 p-5 transition-colors hover:border-gold/40 sm:p-6 md:p-7 dark:bg-card/40"
                 >
                   <div className="absolute top-0 left-0 h-full w-[2px] bg-gold/0 transition-colors group-hover:bg-gold" />
                   <div className="flex items-center justify-between gap-4">

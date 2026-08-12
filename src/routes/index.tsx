@@ -101,44 +101,44 @@ function Hero() {
 
       <motion.div
         style={{ opacity }}
-        className="relative mx-auto flex min-h-[100svh] w-full max-w-6xl flex-col justify-end px-6 pt-32 pb-10 text-ink-foreground md:pb-12"
+        className="relative mx-auto flex min-h-[100svh] w-full max-w-6xl flex-col justify-end px-4 pt-28 pb-8 text-ink-foreground sm:px-6 sm:pt-32 sm:pb-10 md:pb-12"
       >
-        <div className="flex flex-1 items-end py-16 md:py-20">
-          <div className="max-w-3xl">
+        <div className="flex flex-1 items-end py-10 sm:py-14 md:py-20">
+          <div className="w-full max-w-3xl">
             <Reveal>
-              <div className="flex items-center gap-4">
-                <span className="h-px w-8 bg-gold" />
+              <div className="flex items-center gap-3 sm:gap-4">
+                <span className="h-px w-6 shrink-0 bg-gold sm:w-8" />
                 <Kicker>Insights to Impact Business Consulting</Kicker>
               </div>
             </Reveal>
 
             <Reveal delay={0.08}>
-              <p className="mt-7 font-sans text-[0.7rem] font-semibold tracking-[0.28em] text-ink-foreground/55 uppercase">
+              <p className="mt-5 font-sans text-[0.65rem] font-semibold tracking-[0.22em] text-ink-foreground/55 uppercase sm:mt-7 sm:text-[0.7rem] sm:tracking-[0.28em]">
                 Instrex
               </p>
-              <h1 className="mt-3 max-w-[11ch] text-[2.35rem] leading-[1.05] font-normal tracking-[-0.02em] sm:text-5xl md:text-[3.75rem] md:leading-[1.02]">
+              <h1 className="mt-2 max-w-[12ch] text-[2rem] leading-[1.08] font-normal tracking-[-0.02em] sm:mt-3 sm:text-5xl md:text-[3.75rem] md:leading-[1.02]">
                 From Insight to Impact
               </h1>
             </Reveal>
 
-            <Reveal delay={0.14} className="mt-7 max-w-xl">
-              <p className="font-sans text-[1.05rem] leading-[1.75] text-ink-foreground/78 md:text-[1.1rem]">
+            <Reveal delay={0.14} className="mt-5 max-w-xl sm:mt-7">
+              <p className="font-sans text-[0.98rem] leading-[1.7] text-ink-foreground/78 sm:text-[1.05rem] sm:leading-[1.75] md:text-[1.1rem]">
                 We turn market insights into growth plans, and plans into results. A business growth
                 consulting firm built to deliver measurable outcomes.
               </p>
             </Reveal>
 
-            <Reveal delay={0.2} className="mt-9 flex flex-wrap items-center gap-4">
+            <Reveal delay={0.2} className="mt-7 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <Link
                 to="/connect-with-us"
-                className="group inline-flex items-center gap-3 bg-gold px-7 py-3.5 font-sans text-[0.7rem] tracking-[0.2em] text-accent-foreground uppercase transition-all hover:gap-5"
+                className="group inline-flex items-center justify-center gap-3 bg-gold px-6 py-3.5 font-sans text-[0.68rem] tracking-[0.18em] text-accent-foreground uppercase transition-all hover:gap-5 sm:justify-start sm:px-7 sm:text-[0.7rem] sm:tracking-[0.2em]"
               >
                 Connect with us
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 to="/services"
-                className="group inline-flex items-center gap-3 border border-ink-foreground/25 px-7 py-3.5 font-sans text-[0.7rem] tracking-[0.2em] text-ink-foreground/85 uppercase transition-colors hover:border-gold hover:text-gold"
+                className="group inline-flex items-center justify-center gap-3 border border-ink-foreground/25 px-6 py-3.5 font-sans text-[0.68rem] tracking-[0.18em] text-ink-foreground/85 uppercase transition-colors hover:border-gold hover:text-gold sm:justify-start sm:px-7 sm:text-[0.7rem] sm:tracking-[0.2em]"
               >
                 Explore services
                 <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
@@ -148,27 +148,27 @@ function Hero() {
         </div>
 
         {/* Structured bottom rail */}
-        <Reveal delay={0.24} className="border-t border-white/12 pt-6">
-          <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-10">
-            <div className="grid gap-0 sm:grid-cols-3">
+        <Reveal delay={0.24} className="border-t border-white/12 pt-5 sm:pt-6">
+          <div className="grid gap-5 sm:gap-6 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-10">
+            <div className="grid gap-4 sm:grid-cols-3 sm:gap-0">
               {heroPillars.map((p, i) => (
                 <div
                   key={p.label}
-                  className={`border-white/10 py-1 sm:px-5 sm:py-0 ${
+                  className={`border-white/10 pb-4 last:pb-0 sm:px-5 sm:pb-0 sm:py-0 ${
                     i === 0 ? "sm:pl-0" : "sm:border-l"
-                  }`}
+                  } border-b sm:border-b-0`}
                 >
-                  <p className="font-sans text-[0.62rem] tracking-[0.2em] text-gold uppercase">
+                  <p className="font-sans text-[0.62rem] tracking-[0.18em] text-gold uppercase sm:tracking-[0.2em]">
                     {p.index} — {p.label}
                   </p>
-                  <p className="mt-2 font-sans text-sm leading-snug text-ink-foreground/80">
+                  <p className="mt-1.5 font-sans text-[0.9rem] leading-snug text-ink-foreground/80 sm:mt-2 sm:text-sm">
                     {p.text}
                   </p>
                 </div>
               ))}
             </div>
 
-            <div className="flex items-center gap-4 sm:justify-end">
+            <div className="flex items-center justify-between gap-4 sm:justify-end">
               <p className="font-sans text-[0.65rem] tracking-[0.18em] text-ink-foreground/45 tabular-nums uppercase">
                 {String(index + 1).padStart(2, "0")} / {String(heroSlides.length).padStart(2, "0")}
               </p>
@@ -209,21 +209,21 @@ function Home() {
     <>
       <Hero />
 
-      <Section className="!py-14 md:!py-16">
+      <Section className="!py-12 sm:!py-14 md:!py-16">
         <div className="mx-auto w-full max-w-6xl">
-          <Reveal className="relative grid items-start gap-10 border-b border-hairline pb-12 md:grid-cols-12 md:gap-12 md:pb-14 lg:gap-16">
+          <Reveal className="relative grid items-start gap-8 border-b border-hairline pb-10 sm:gap-10 sm:pb-12 md:grid-cols-12 md:gap-12 md:pb-14 lg:gap-16">
             <div className="absolute top-0 left-0 h-full w-px bg-gradient-to-b from-gold via-gold/40 to-transparent" />
 
-            <div className="space-y-8 pl-5 md:col-span-7 md:pl-7">
-              <div className="space-y-5">
-                <div className="flex items-center gap-4">
-                  <span className="h-px w-8 bg-gold" />
+            <div className="order-2 space-y-6 pl-4 sm:space-y-8 sm:pl-5 md:order-1 md:col-span-7 md:pl-7">
+              <div className="space-y-4 sm:space-y-5">
+                <div className="flex items-center gap-3 sm:gap-4">
+                  <span className="h-px w-6 bg-gold sm:w-8" />
                   <p className="kicker">Overview</p>
                 </div>
-                <h2 className="max-w-[18ch] text-3xl leading-[1.12] font-normal tracking-[-0.015em] md:text-[2.55rem]">
+                <h2 className="max-w-[18ch] text-[1.75rem] leading-[1.15] font-normal tracking-[-0.015em] sm:text-3xl md:text-[2.55rem] md:leading-[1.12]">
                   Research and Growth Plans, Built Together.
                 </h2>
-                <p className="prose-body max-w-xl text-[1.05rem]">
+                <p className="prose-body max-w-xl sm:text-[1.05rem]">
                   We help FMCG (foods &amp; beverages, personal care, cosmetics, &amp; home care),
                   fashion, engineering &amp; technology, manufacturing, and consumer services
                   companies in India turn market insight into business growth. We connect research
@@ -231,12 +231,12 @@ function Home() {
                 </p>
               </div>
 
-              <div className="grid gap-4 border-t border-hairline pt-6 sm:grid-cols-2">
+              <div className="grid gap-3 border-t border-hairline pt-5 sm:grid-cols-2 sm:gap-4 sm:pt-6">
                 <div className="border border-hairline bg-muted/40 p-4 dark:bg-card/30">
                   <p className="font-sans text-[0.62rem] font-semibold tracking-[0.18em] text-gold uppercase">
                     01 — Integrated
                   </p>
-                  <p className="prose-body mt-3 text-[0.95rem] leading-relaxed">
+                  <p className="prose-body mt-3 text-[0.92rem] leading-relaxed sm:text-[0.95rem]">
                     Most consulting firms treat research and strategy as separate services. We don’t.
                     Every recommendation is grounded in what we’ve found in the market.
                   </p>
@@ -245,7 +245,7 @@ function Home() {
                   <p className="font-sans text-[0.62rem] font-semibold tracking-[0.18em] text-gold uppercase">
                     02 — Through execution
                   </p>
-                  <p className="prose-body mt-3 text-[0.95rem] leading-relaxed">
+                  <p className="prose-body mt-3 text-[0.92rem] leading-relaxed sm:text-[0.95rem]">
                     We stay involved through execution too. A strategy is only useful if it leaves
                     the slide deck, so we work alongside clients to make sure it does.
                   </p>
@@ -273,11 +273,11 @@ function Home() {
               </div>
             </div>
 
-            <div className="pl-5 md:col-span-5 md:pl-0">
+            <div className="order-1 pl-4 sm:pl-5 md:order-2 md:col-span-5 md:pl-0">
               <div className="md:sticky md:top-28">
                 <figure className="group relative">
-                  <div className="absolute -top-3 -right-3 hidden h-24 w-24 border border-gold/40 md:block" />
-                  <div className="absolute -bottom-3 -left-3 hidden h-24 w-24 border border-hairline md:block" />
+                  <div className="absolute -top-3 -right-3 hidden h-24 w-24 border border-gold/40 lg:block" />
+                  <div className="absolute -bottom-3 -left-3 hidden h-24 w-24 border border-hairline lg:block" />
                   <div className="relative overflow-hidden border border-hairline bg-muted">
                     <img
                       src={homeArt}
@@ -285,14 +285,14 @@ function Home() {
                       loading="lazy"
                       width={1600}
                       height={1200}
-                      className="aspect-[4/5] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                      className="aspect-[16/11] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03] sm:aspect-[4/5]"
                     />
                     <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/55 via-transparent to-transparent" />
-                    <div className="absolute inset-x-0 bottom-0 p-5 md:p-6">
+                    <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 md:p-6">
                       <p className="font-sans text-[0.62rem] font-semibold tracking-[0.2em] text-gold uppercase">
                         Insight → Strategy → Impact
                       </p>
-                      <p className="mt-2 max-w-[18ch] font-sans text-sm leading-snug text-ink-foreground">
+                      <p className="mt-2 max-w-[20ch] font-sans text-sm leading-snug text-ink-foreground">
                         Evidence-led growth plans for Indian businesses
                       </p>
                     </div>
@@ -311,11 +311,11 @@ function Home() {
             </div>
           </Reveal>
 
-          <div className="pt-10 md:pt-12">
+          <div className="pt-8 sm:pt-10 md:pt-12">
             <Reveal>
               <SectionRule>What sets us apart</SectionRule>
             </Reveal>
-            <div className="grid gap-5 md:grid-cols-3 md:gap-6">
+            <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 md:gap-6">
               <ServiceBlock
                 index="01"
                 title="Research with strategy"
@@ -414,13 +414,13 @@ function Home() {
         </ServiceBlock>
       </ServiceCatalog>
 
-      <Section className="!py-14 md:!py-16" tone="muted">
+      <Section className="!py-12 sm:!py-14 md:!py-16" tone="muted">
         <div className="mx-auto w-full max-w-6xl">
-          <Reveal className="relative grid items-start gap-10 border-b border-hairline pb-12 md:grid-cols-12 md:gap-16 md:pb-14">
+          <Reveal className="relative grid items-start gap-8 border-b border-hairline pb-10 sm:gap-10 sm:pb-12 md:grid-cols-12 md:gap-16 md:pb-14">
             <div className="absolute top-0 left-0 h-full w-px bg-gradient-to-b from-gold via-gold/40 to-transparent" />
-            <div className="space-y-5 pl-5 md:col-span-7 md:pl-7">
+            <div className="space-y-4 pl-4 sm:space-y-5 sm:pl-5 md:col-span-7 md:pl-7">
               <p className="kicker">Industries</p>
-              <h2 className="text-3xl leading-tight font-normal md:text-[2.35rem]">
+              <h2 className="text-[1.75rem] leading-tight font-normal sm:text-3xl md:text-[2.35rem]">
                 Industries We Serve
               </h2>
               <p className="prose-body">
@@ -431,7 +431,7 @@ function Home() {
                 template.
               </p>
             </div>
-            <div className="space-y-4 pl-5 md:col-span-5 md:pl-0 md:pt-8">
+            <div className="space-y-4 pl-4 sm:pl-5 md:col-span-5 md:pl-0 md:pt-8">
               <p className="font-sans text-[0.68rem] font-semibold tracking-[0.2em] text-muted-foreground uppercase">
                 Focus sectors
               </p>
@@ -441,16 +441,16 @@ function Home() {
             </div>
           </Reveal>
 
-          <div className="pt-10 md:pt-12">
+          <div className="pt-8 sm:pt-10 md:pt-12">
             <Reveal>
               <SectionRule>Sector coverage</SectionRule>
             </Reveal>
-            <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {industries.map((industry, i) => (
                 <Reveal
                   key={industry}
                   delay={i * 0.04}
-                  className="group flex items-start gap-4 border border-hairline bg-background/50 px-5 py-4 transition-colors hover:border-gold/40"
+                  className="group flex items-start gap-3 border border-hairline bg-background/50 px-4 py-3.5 transition-colors hover:border-gold/40 sm:gap-4 sm:px-5 sm:py-4"
                 >
                   <span className="mt-0.5 font-sans text-[0.65rem] font-semibold tracking-[0.16em] text-gold">
                     {String(i + 1).padStart(2, "0")}
@@ -465,18 +465,18 @@ function Home() {
         </div>
       </Section>
 
-      <Section className="!py-14 md:!py-16" tone="ink">
+      <Section className="!py-12 sm:!py-14 md:!py-16" tone="ink">
         <div className="mx-auto w-full max-w-6xl">
           <Reveal>
             <SectionRule>Selected clients</SectionRule>
           </Reveal>
           <Reveal delay={0.08}>
-            <h2 className="max-w-2xl text-3xl leading-tight font-normal text-ink-foreground md:text-[2.35rem]">
+            <h2 className="max-w-2xl text-[1.75rem] leading-tight font-normal text-ink-foreground sm:text-3xl md:text-[2.35rem]">
               Brands We’ve Worked With
             </h2>
-            <div className="mt-6 h-px w-24 bg-gold" />
+            <div className="mt-5 h-px w-16 bg-gold sm:mt-6 sm:w-24" />
           </Reveal>
-          <Reveal delay={0.12} className="mt-12 border border-white/10 bg-white/5 p-6 md:p-10">
+          <Reveal delay={0.12} className="mt-8 border border-white/10 bg-white/5 p-4 sm:mt-12 sm:p-6 md:p-10">
             <img
               src={brandLogos}
               alt="Logos of brands we have worked with"
@@ -489,22 +489,24 @@ function Home() {
         </div>
       </Section>
 
-      <Section className="!py-14 md:!py-16" tone="muted">
+      <Section className="!py-12 sm:!py-14 md:!py-16" tone="muted">
         <div className="mx-auto w-full max-w-6xl">
-          <Reveal className="relative grid items-center gap-10 md:grid-cols-12 md:gap-16">
+          <Reveal className="relative grid items-center gap-8 sm:gap-10 md:grid-cols-12 md:gap-16">
             <div className="absolute top-0 left-0 h-full w-px bg-gradient-to-b from-gold via-gold/40 to-transparent" />
-            <div className="space-y-5 pl-5 md:col-span-7 md:pl-7">
+            <div className="space-y-4 pl-4 sm:space-y-5 sm:pl-5 md:col-span-7 md:pl-7">
               <p className="kicker">Next step</p>
-              <h2 className="text-3xl leading-tight font-normal md:text-[2.35rem]">Connect with us</h2>
+              <h2 className="text-[1.75rem] leading-tight font-normal sm:text-3xl md:text-[2.35rem]">
+                Connect with us
+              </h2>
               <div className="space-y-1 font-sans text-sm tracking-[0.08em] text-muted-foreground">
-                <p>business@instrex.in</p>
+                <p className="break-all">business@instrex.in</p>
                 <p>+91 7011845620</p>
               </div>
             </div>
-            <div className="pl-5 md:col-span-5 md:pl-0 md:flex md:justify-end">
+            <div className="pl-4 sm:pl-5 md:col-span-5 md:flex md:justify-end md:pl-0">
               <Link
                 to="/connect-with-us"
-                className="group inline-flex items-center gap-3 border border-foreground/25 px-8 py-4 font-sans text-[0.72rem] tracking-[0.2em] uppercase transition-colors hover:border-gold hover:text-gold"
+                className="group inline-flex w-full items-center justify-center gap-3 border border-foreground/25 px-8 py-4 font-sans text-[0.72rem] tracking-[0.2em] uppercase transition-colors hover:border-gold hover:text-gold sm:w-auto"
               >
                 Submit your enquiry
                 <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />

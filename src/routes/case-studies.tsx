@@ -123,7 +123,7 @@ function CaseStudies() {
               <SectionRule>Selected work</SectionRule>
             </Reveal>
 
-            <div className="grid gap-5 md:grid-cols-2 md:gap-6">
+            <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 md:gap-6">
               {cases.map((c, i) => (
                 <Reveal key={c.to} delay={i * 0.05} className="h-full">
                   <Link
@@ -141,16 +141,16 @@ function CaseStudies() {
                         className="aspect-[16/10] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                       />
                     </div>
-                    <div className="flex flex-1 flex-col p-6 md:p-7">
-                      <div className="flex items-start justify-between gap-4">
-                        <p className="font-sans text-[0.68rem] font-semibold tracking-[0.18em] text-gold uppercase">
+                    <div className="flex flex-1 flex-col p-5 sm:p-6 md:p-7">
+                      <div className="flex items-start justify-between gap-3 sm:gap-4">
+                        <p className="font-sans text-[0.65rem] font-semibold tracking-[0.16em] text-gold uppercase sm:text-[0.68rem] sm:tracking-[0.18em]">
                           {c.label}
                         </p>
                         <span className="font-display text-2xl leading-none text-gold/40 transition-colors group-hover:text-gold md:text-3xl">
                           {c.index}
                         </span>
                       </div>
-                      <h2 className="mt-4 text-[1.25rem] leading-snug font-normal md:text-[1.4rem]">
+                      <h2 className="mt-3 text-[1.15rem] leading-snug font-normal sm:mt-4 sm:text-[1.25rem] md:text-[1.4rem]">
                         {c.title}
                       </h2>
                       <p className="prose-body mt-4 flex-1 text-[0.95rem] leading-relaxed">

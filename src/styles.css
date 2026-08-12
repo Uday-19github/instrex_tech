@@ -116,6 +116,7 @@
   html {
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
   }
 
   body {
@@ -123,6 +124,14 @@
     color: var(--color-foreground);
     font-family: var(--font-body);
     font-feature-settings: "ss01", "cv01";
+    overflow-x: clip;
+  }
+
+  img,
+  video,
+  svg {
+    max-width: 100%;
+    height: auto;
   }
 
   h1,
@@ -131,6 +140,7 @@
   h4 {
     font-family: var(--font-display);
     letter-spacing: -0.015em;
+    overflow-wrap: anywhere;
   }
 }
 
@@ -150,11 +160,15 @@
 /* Small uppercase eyebrow label */
 @utility kicker {
   font-family: var(--font-sans);
-  font-size: 0.6875rem;
+  font-size: 0.625rem;
   font-weight: 600;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--gold);
+  @media (min-width: 640px) {
+    font-size: 0.6875rem;
+    letter-spacing: 0.24em;
+  }
 }
 
 @utility lift {
@@ -170,9 +184,14 @@
 }
 
 @utility prose-body {
-  font-size: 1.0625rem;
-  line-height: 1.85;
+  font-size: 0.975rem;
+  line-height: 1.8;
   color: var(--muted-foreground);
+  overflow-wrap: anywhere;
+  @media (min-width: 640px) {
+    font-size: 1.0625rem;
+    line-height: 1.85;
+  }
   & strong {
     color: var(--foreground);
     font-weight: 600;

@@ -21,7 +21,7 @@ export function Section({
     muted: "bg-muted text-foreground",
   };
   return (
-    <section id={id} className={`${tones[tone]} px-6 py-24 md:py-32 ${className}`}>
+    <section id={id} className={`${tones[tone]} px-4 py-16 sm:px-6 sm:py-20 md:py-28 ${className}`}>
       <div className={constrain ? "mx-auto w-full max-w-6xl" : "w-full"}>{children}</div>
     </section>
   );
@@ -79,11 +79,11 @@ export function BandLabel({ children }: { children: ReactNode }) {
 /** Gold method / capability tags. */
 export function MetaTags({ items }: { items: string[] }) {
   return (
-    <ul className="flex flex-wrap gap-2.5">
+    <ul className="flex flex-wrap gap-2 sm:gap-2.5">
       {items.map((item) => (
         <li
           key={item}
-          className="border border-gold/35 bg-gold/8 px-3.5 py-2 font-sans text-[0.68rem] font-semibold tracking-[0.14em] text-foreground uppercase"
+          className="border border-gold/35 bg-gold/8 px-2.5 py-1.5 font-sans text-[0.62rem] font-semibold tracking-[0.12em] text-foreground uppercase sm:px-3.5 sm:py-2 sm:text-[0.68rem] sm:tracking-[0.14em]"
         >
           {item}
         </li>
@@ -113,15 +113,15 @@ export function ServiceCatalog({
   children: ReactNode;
 }) {
   return (
-    <Section className="!py-14 md:!py-16">
+    <Section className="!py-12 sm:!py-14 md:!py-16">
       <div className="mx-auto w-full max-w-6xl">
-        <Reveal className="relative grid items-start gap-10 border-b border-hairline pb-12 md:grid-cols-12 md:gap-16 md:pb-14">
+        <Reveal className="relative grid items-start gap-8 border-b border-hairline pb-10 sm:gap-10 sm:pb-12 md:grid-cols-12 md:gap-16 md:pb-14">
           <div className="absolute top-0 left-0 h-full w-px bg-gradient-to-b from-gold via-gold/40 to-transparent md:h-[calc(100%-0.5rem)]" />
-          <div className="space-y-5 pl-5 md:col-span-7 md:pl-7">
+          <div className="space-y-4 pl-4 sm:space-y-5 sm:pl-5 md:col-span-7 md:pl-7">
             <p className="kicker">Overview</p>
             {intro}
           </div>
-          <div className="space-y-4 pl-5 md:col-span-5 md:pl-0 md:pt-8">
+          <div className="space-y-4 pl-4 sm:pl-5 md:col-span-5 md:pl-0 md:pt-8">
             {tags && tags.length > 0 ? (
               <>
                 <p className="font-sans text-[0.68rem] font-semibold tracking-[0.2em] text-muted-foreground uppercase">
@@ -135,13 +135,15 @@ export function ServiceCatalog({
           </div>
         </Reveal>
 
-        <div className="pt-10 md:pt-12">
-          <Reveal className="mb-8 flex items-center gap-5">
+        <div className="pt-8 sm:pt-10 md:pt-12">
+          <Reveal className="mb-6 flex items-center gap-4 sm:mb-8 sm:gap-5">
             <p className="kicker shrink-0">{offeringsLabel}</p>
             <span className="h-px flex-1 bg-hairline" />
           </Reveal>
           <div
-            className={`grid gap-5 md:gap-6 ${columns === 3 ? "md:grid-cols-3" : "md:grid-cols-2"}`}
+            className={`grid gap-4 sm:gap-5 md:gap-6 ${
+              columns === 3 ? "sm:grid-cols-2 lg:grid-cols-3" : "sm:grid-cols-2"
+            }`}
           >
             {children}
           </div>
@@ -166,11 +168,13 @@ export function ServiceBlock({
   action?: ReactNode;
 }) {
   return (
-    <Reveal className="group relative flex h-full flex-col border border-hairline bg-background/40 p-6 transition-colors duration-500 hover:border-gold/40 md:p-8 dark:bg-card/40">
+    <Reveal className="group relative flex h-full flex-col border border-hairline bg-background/40 p-5 transition-colors duration-500 hover:border-gold/40 sm:p-6 md:p-8 dark:bg-card/40">
       <div className="absolute top-0 left-0 h-full w-[2px] bg-gold/0 transition-colors duration-500 group-hover:bg-gold" />
-      <div className="mb-5 flex min-h-[3.25rem] items-start justify-between gap-4">
-        <h2 className="text-[1.35rem] leading-snug font-normal md:text-[1.5rem]">{title}</h2>
-        <span className="shrink-0 font-display text-3xl leading-none text-gold/45 transition-colors duration-500 group-hover:text-gold md:text-4xl">
+      <div className="mb-4 flex min-h-0 items-start justify-between gap-3 sm:mb-5 sm:min-h-[3.25rem] sm:gap-4">
+        <h2 className="text-[1.2rem] leading-snug font-normal sm:text-[1.35rem] md:text-[1.5rem]">
+          {title}
+        </h2>
+        <span className="shrink-0 font-display text-2xl leading-none text-gold/45 transition-colors duration-500 group-hover:text-gold sm:text-3xl md:text-4xl">
           {index}
         </span>
       </div>
@@ -223,13 +227,13 @@ export function PageHeader({
         className="absolute inset-0 -z-10 h-full w-full object-cover"
       />
       <div className="absolute inset-0 -z-10 bg-ink/65" />
-      <div className="mx-auto flex min-h-[42vh] w-full max-w-6xl flex-col justify-end px-6 pt-36 pb-14 md:min-h-[46vh] md:pb-16">
+      <div className="mx-auto flex min-h-[38vh] w-full max-w-6xl flex-col justify-end px-4 pt-28 pb-10 sm:min-h-[42vh] sm:px-6 sm:pt-36 sm:pb-14 md:min-h-[46vh] md:pb-16">
         <Reveal>
           {kicker ? <p className="kicker">{kicker}</p> : null}
-          <h1 className="mt-5 max-w-4xl text-4xl leading-[1.08] font-normal md:text-5xl lg:text-[3.5rem]">
+          <h1 className="mt-4 max-w-4xl text-[1.85rem] leading-[1.12] font-normal sm:mt-5 sm:text-4xl md:text-5xl lg:text-[3.5rem]">
             {title}
           </h1>
-          <div className="mt-8 h-px w-24 bg-gold" />
+          <div className="mt-6 h-px w-16 bg-gold sm:mt-8 sm:w-24" />
         </Reveal>
       </div>
     </header>
@@ -375,16 +379,18 @@ export function FeatureBand({
     muted: "bg-muted text-foreground",
   };
   return (
-    <section className={`${tones[tone]} px-6 py-24 md:py-32`}>
+    <section className={`${tones[tone]} px-4 py-14 sm:px-6 sm:py-20 md:py-28`}>
       <div
-        className={`mx-auto grid w-full max-w-6xl items-start gap-14 md:gap-20 ${
+        className={`mx-auto grid w-full max-w-6xl items-start gap-8 sm:gap-12 md:gap-16 ${
           image ? "md:grid-cols-2 md:items-center" : ""
         }`}
       >
-        <Reveal className={image ? (flip ? "md:order-2" : "") : "mx-auto w-full max-w-3xl"}>
+        <Reveal className={image ? (flip ? "md:order-2" : "") : "w-full max-w-3xl"}>
           {eyebrow ? <p className="kicker">{eyebrow}</p> : null}
-          <h2 className="mt-5 text-3xl leading-[1.12] font-normal md:text-[2.75rem]">{title}</h2>
-          <div className="mt-10 space-y-7">{children}</div>
+          <h2 className="mt-4 text-[1.65rem] leading-[1.15] font-normal sm:mt-5 sm:text-3xl md:text-[2.75rem]">
+            {title}
+          </h2>
+          <div className="mt-7 space-y-6 sm:mt-10 sm:space-y-7">{children}</div>
         </Reveal>
         {image ? (
           <Reveal delay={0.12} className={flip ? "md:order-1" : ""}>
@@ -433,13 +439,15 @@ export function Chapter({
   wideMedia?: boolean;
 }) {
   return (
-    <Reveal className="relative grid gap-6 py-10 md:grid-cols-12 md:gap-10 md:py-12">
+    <Reveal className="relative grid gap-4 py-8 sm:gap-6 sm:py-10 md:grid-cols-12 md:gap-10 md:py-12">
       <div className="md:col-span-3">
         <p className="kicker">{label}</p>
       </div>
       <div className="md:col-span-9">
         {title ? (
-          <h2 className="text-2xl leading-[1.2] font-normal md:text-[2rem]">{title}</h2>
+          <h2 className="text-[1.35rem] leading-[1.25] font-normal sm:text-2xl md:text-[2rem]">
+            {title}
+          </h2>
         ) : null}
         {children ? <div className={`space-y-5 ${title ? "mt-5" : ""}`}>{children}</div> : null}
         {media ? (
