@@ -9,7 +9,11 @@ type NavItem = { label: string; to: string; children?: { label: string; to: stri
 
 export const NAV: NavItem[] = [
   { label: "Home", to: "/" },
+<<<<<<< HEAD
   { label: "About", to: "/about" },
+=======
+  { label: "About Us", to: "/about" },
+>>>>>>> master
   {
     label: "Services",
     to: "/services",

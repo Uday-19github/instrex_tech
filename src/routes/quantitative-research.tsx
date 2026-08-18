@@ -38,7 +38,11 @@ function QuantitativeResearch() {
 
       <Section className="!py-14 md:!py-16">
         <Story>
+<<<<<<< HEAD
           <Chapter label="Context" title="Would seniors pay for a bundled care plan?">
+=======
+          <Chapter label="The Challenge">
+>>>>>>> master
             <p className="prose-body">
               A senior care provider wanted to launch a subscription platform that bundled
               healthcare, housekeeping, and daily assistance into one plan for urban seniors.
@@ -49,11 +53,16 @@ function QuantitativeResearch() {
             </p>
           </Chapter>
 
+<<<<<<< HEAD
           <Chapter label="Research" title="300 decision-makers across five cities">
+=======
+          <Chapter label="What We Did">
+>>>>>>> master
             <p className="prose-body">
               We ran a face-to-face quantitative study across five South Indian cities.
             </p>
             <p className="prose-body">
+<<<<<<< HEAD
               We surveyed 300 seniors, all 65 or older, all decision-makers on household services. We
               tested three plans: Superior, Prime, and Basic.
             </p>
@@ -80,6 +89,44 @@ function QuantitativeResearch() {
           </Chapter>
 
           <Chapter label="Outcome" title="Evidence before build">
+=======
+              We surveyed 300 seniors, all 65 or older, all decision-makers on household services.
+              We tested three plans: Superior, Prime, and Basic.
+            </p>
+          </Chapter>
+
+          <Chapter label="What We Found">
+            <p className="prose-body">
+              Seniors were already spending a lot each month on individual providers, mostly for
+              healthcare and housekeeping. That told us price wasn't the main barrier. What they
+              wanted was convenience and someone reliable to coordinate everything.
+            </p>
+            <p className="prose-body">
+              Prime got the strongest response. Superior did well too. Basic barely moved the
+              needle. Seniors wanted a full solution, not a cut-down version.
+            </p>
+            <p className="prose-body">
+              Three services came up again and again as the ones that actually mattered: medicine
+              delivery, regular check-ups, and home cleaning. Any bundle missing these struggled to
+              land.
+            </p>
+          </Chapter>
+
+          <Chapter label="What We Recommended">
+            <p className="prose-body">
+              Launch Superior and Prime. Drop Basic for now.
+            </p>
+            <p className="prose-body">
+              Sell the idea of one trusted partner instead of leading with price.
+            </p>
+            <p className="prose-body">
+              Split the marketing too: traditional retirees respond to vernacular TV and print,
+              while digitally active seniors and their caregivers are on OTT and social media.
+            </p>
+          </Chapter>
+
+          <Chapter label="The Result">
+>>>>>>> master
             <p className="prose-body">
               The client had clear proof that the model worked, a shortlist of which plans to build,
               and a go-to-market plan built around real audience segments. That gave them a faster,

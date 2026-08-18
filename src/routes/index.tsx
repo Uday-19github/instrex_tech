@@ -8,7 +8,10 @@ import heroSlide2 from "@/assets/bridge-insight-impact.jpg";
 import heroSlide3 from "@/assets/insight-handshake.jpg";
 import heroSlide4 from "@/assets/about-approach.jpg";
 import homeArt from "@/assets/home-insight-growth.png";
+<<<<<<< HEAD
 import brandLogos from "@/assets/brand-logos.png";
+=======
+>>>>>>> master
 import { Reveal } from "@/components/site/Reveal";
 import {
   Kicker,
@@ -52,6 +55,36 @@ const heroPillars = [
   { index: "03", label: "Execution", text: "Implementation & Funding Support" },
 ];
 
+<<<<<<< HEAD
+=======
+const clientLogos = [
+  "01_algyas_exports.png",
+  "02_amway.png",
+  "03_airtel.png",
+  "04_food_service_india.png",
+  "05_ethiek.png",
+  "06_chefs_art.png",
+  "07_glenzo.png",
+  "08_kantar_imrb.png",
+  "09_linc_pens.png",
+  "10_mc_saatchi.png",
+  "11_marico.png",
+  "12_mum_and_you.png",
+  "13_parachute.png",
+  "14_paras_dairy.png",
+  "15_peshage.png",
+  "16_sanchi.png",
+  "17_sunedison.png",
+  "18_tata_bluescope_steel.png",
+  "19_chatterjee_group.png",
+  "20_vipar_auto.png",
+];
+
+const clientLogoTrack = [...clientLogos, ...clientLogos];
+
+// (removed eager logo imports to avoid SSR/runtime errors)
+
+>>>>>>> master
 function KnowMore({ to }: { to: string }) {
   return (
     <Link
@@ -77,7 +110,11 @@ function Hero() {
   }, []);
 
   return (
+<<<<<<< HEAD
     <div ref={ref} className="relative isolate min-h-[100svh] overflow-hidden bg-ink">
+=======
+    <div ref={ref} className="relative isolate min-h-[85svh] overflow-hidden bg-ink">
+>>>>>>> master
       <motion.div style={{ y }} className="absolute inset-0 -z-20 h-[115%] w-full">
         <AnimatePresence initial={false} mode="wait">
           <motion.img
@@ -101,6 +138,7 @@ function Hero() {
 
       <motion.div
         style={{ opacity }}
+<<<<<<< HEAD
         className="relative mx-auto flex min-h-[100svh] w-full max-w-6xl flex-col justify-end px-4 pt-28 pb-8 text-ink-foreground sm:px-6 sm:pt-32 sm:pb-10 md:pb-12"
       >
         <div className="flex flex-1 items-end py-10 sm:py-14 md:py-20">
@@ -125,6 +163,27 @@ function Hero() {
               <p className="font-sans text-[0.98rem] leading-[1.7] text-ink-foreground/78 sm:text-[1.05rem] sm:leading-[1.75] md:text-[1.1rem]">
                 We turn market insights into growth plans, and plans into results. A business growth
                 consulting firm built to deliver measurable outcomes.
+=======
+        className="relative mx-auto flex min-h-[85svh] w-full max-w-6xl flex-col justify-center px-4 pt-16 pb-8 text-ink-foreground sm:px-6 sm:pt-20 sm:pb-8 md:pb-10"
+      >
+        <div className="flex flex-1 items-center py-6 sm:py-8 md:py-10">
+          <div className="w-full max-w-3xl">
+            <Reveal>
+              <div className="flex items-center gap-3 sm:gap-4">
+                  <span className="h-px w-6 shrink-0 bg-gold sm:w-8" />
+                  <p className="kicker text-[0.95rem] font-semibold sm:text-[1.05rem]">from insight to impact</p>
+                </div>
+            </Reveal>
+
+            {/* Hero title removed as requested */}
+
+            <Reveal delay={0.14} className="mt-5 max-w-xl sm:mt-7">
+              <p className="font-sans text-[1.18rem] leading-[1.75] text-ink-foreground/78 sm:text-[1.28rem] sm:leading-[1.8] md:text-[1.4rem]">
+                We turn market insights into growth plans, and plans into results.
+              </p>
+              <p className="mt-3 font-sans text-[1.18rem] leading-[1.75] text-ink-foreground/78 sm:mt-4 sm:text-[1.28rem] sm:leading-[1.8] md:text-[1.3rem] md:mt-4">
+                A business growth consulting firm built to deliver measurable outcomes.
+>>>>>>> master
               </p>
             </Reveal>
 
@@ -150,6 +209,7 @@ function Hero() {
         {/* Structured bottom rail */}
         <Reveal delay={0.24} className="border-t border-white/12 pt-5 sm:pt-6">
           <div className="grid gap-5 sm:gap-6 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-10">
+<<<<<<< HEAD
             <div className="grid gap-4 sm:grid-cols-3 sm:gap-0">
               {heroPillars.map((p, i) => (
                 <div
@@ -162,6 +222,15 @@ function Hero() {
                     {p.index} — {p.label}
                   </p>
                   <p className="mt-1.5 font-sans text-[0.9rem] leading-snug text-ink-foreground/80 sm:mt-2 sm:text-sm">
+=======
+            <div className="grid gap-6 sm:grid-cols-3 sm:gap-6">
+              {heroPillars.map((p) => (
+                <div key={p.label} className="rounded-md bg-background/6 p-6">
+                  <p className="font-sans text-[0.95rem] tracking-[0.12em] text-gold uppercase">
+                    {p.label}
+                  </p>
+                  <p className="mt-3 font-sans text-[1.05rem] leading-snug text-ink-foreground/85">
+>>>>>>> master
                     {p.text}
                   </p>
                 </div>
@@ -209,6 +278,7 @@ function Home() {
     <>
       <Hero />
 
+<<<<<<< HEAD
       <Section className="!py-12 sm:!py-14 md:!py-16">
         <div className="mx-auto w-full max-w-6xl">
           <Reveal className="relative grid items-start gap-8 border-b border-hairline pb-10 sm:gap-10 sm:pb-12 md:grid-cols-12 md:gap-12 md:pb-14 lg:gap-16">
@@ -307,10 +377,55 @@ function Home() {
                     </Link>
                   </figcaption>
                 </figure>
+=======
+      <Section className="!py-6 sm:!py-8 md:!py-10">
+        <div className="mx-auto w-full max-w-6xl">
+          <Reveal className="relative grid items-center gap-6 md:grid-cols-12">
+            <div className="absolute top-0 left-0 h-full w-px bg-gradient-to-b from-gold via-gold/40 to-transparent md:h-[calc(100%-0.5rem)]" />
+
+            <div className="md:col-span-7 pl-3 sm:pl-4">
+              <div className="space-y-4">
+                <div className="flex items-center gap-3">
+                  <span className="h-px w-6 bg-gold" />
+                  <p className="kicker">Overview</p>
+                </div>
+                <div>
+                  <p className="prose-body max-w-xl sm:text-[1.05rem]">
+                    At Instrex, we help FMCG (foods &amp; beverages, personal care, cosmetics, &amp; home care), fashion, engineering &amp; technology, manufacturing, and consumer services companies in India turn market insight into business growth. We connect research with strategy so that decisions are backed by evidence, not guesswork.
+                  </p>
+
+                  <p className="prose-body mt-3 max-w-xl sm:text-[1.05rem]">
+                    Most consulting firms treat research and strategy as separate services. We don't. Every recommendation we make is grounded in what we've actually found in the market, and every research project we run is designed with a business decision in mind.
+                  </p>
+
+                  <p className="prose-body mt-3 max-w-xl sm:text-[1.05rem]">
+                    We stay involved through execution too. A strategy is only useful if it leaves the slide deck, so we work alongside our clients to make sure it does.
+                  </p>
+
+                  <p className="prose-body mt-3 max-w-xl sm:text-[1.05rem]">
+                    Our team has led businesses and built new ventures across industries. That experience shapes how we advise: practical, specific, and grounded in what actually moves a business forward.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="md:col-span-5 pl-3 sm:pl-4">
+              <div className="relative overflow-hidden border border-hairline bg-muted">
+                <img
+                  src={homeArt}
+                  alt="Market signals converging into a bridge that leads to a growing city"
+                  loading="lazy"
+                  width={1600}
+                  height={1200}
+                  className="aspect-[16/11] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03] sm:aspect-[4/5]"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/55 via-transparent to-transparent" />
+>>>>>>> master
               </div>
             </div>
           </Reveal>
 
+<<<<<<< HEAD
           <div className="pt-8 sm:pt-10 md:pt-12">
             <Reveal>
               <SectionRule>What sets us apart</SectionRule>
@@ -345,10 +460,14 @@ function Home() {
               />
             </div>
           </div>
+=======
+          {/* "What sets us apart" section removed as requested */}
+>>>>>>> master
         </div>
       </Section>
 
       <ServiceCatalog
+<<<<<<< HEAD
         offeringsLabel="Services"
         tagsLabel="Practice areas"
         tags={["Insights", "Strategy", "Execution", "Funding Support"]}
@@ -375,17 +494,61 @@ function Home() {
             "Sales and distribution channel insights",
             "Business and B2B research",
             "Competitor benchmarking and evaluation",
+=======
+        intro={<></>}
+        offeringsLabel="Services"
+        columns={3}
+        showOverviewKicker={false}
+        sectionClassName="!py-4 sm:!py-6 md:!py-6"
+      >
+        <ServiceBlock
+          index="01"
+          title={"Insights — Market Research and Analysis"}
+          points={[
+            <span key="p1">
+              Consumer
+              <br />
+              needs and preference mapping
+            </span>,
+            <span key="p2">
+              Brand
+              <br />
+              equity, positioning, and performance analysis
+            </span>,
+            <span key="p3">
+              Sales
+              <br />
+              and distribution channel insights
+            </span>,
+            <span key="p4">
+              Business
+              <br />
+              and B2B research
+            </span>,
+            <span key="p5">
+              Competitor
+              <br />
+              benchmarking and evaluation
+            </span>,
+>>>>>>> master
           ]}
           action={<KnowMore to="/market-research" />}
         >
           <p className="prose-body">Market Research and Analysis</p>
+<<<<<<< HEAD
           <MetaTags
             items={["Qualitative", "Quantitative", "AI Tools", "Secondary"]}
           />
+=======
+          <p className="prose-body">
+            <em>Qualitative Research | Quantitative Research | AI Tools-Based Research | Secondary Research</em>
+          </p>
+>>>>>>> master
         </ServiceBlock>
 
         <ServiceBlock
           index="02"
+<<<<<<< HEAD
           title="Strategy"
           points={[
             "Business modelling and growth blueprint for sustained value creation",
@@ -393,6 +556,30 @@ function Home() {
             "Mid-term and long-term financial planning",
             "Market and financial feasibility for new ventures",
             "Product, pricing, sales, brand, and communication planning",
+=======
+          title={"Strategy — Business Growth Blueprint"}
+          points={[
+            <span key="s1">
+              Business
+              <br />
+              modelling and growth blueprint for sustained value creation
+            </span>,
+            <span key="s2">
+              Go
+              <br />
+              to market strategy
+            </span>,
+            <span key="s3">
+              Mid-term
+              <br />
+              and long-term financial planning
+            </span>,
+            <span key="s4">
+              Market
+              <br />
+              and financial feasibility for new ventures
+            </span>,
+>>>>>>> master
           ]}
           action={<KnowMore to="/business-strategy" />}
         >
@@ -401,6 +588,7 @@ function Home() {
 
         <ServiceBlock
           index="03"
+<<<<<<< HEAD
           title="Execution"
           points={[
             "Strategy implementation with specialist partner facilitation",
@@ -411,6 +599,22 @@ function Home() {
           action={<KnowMore to="/strategy-execution" />}
         >
           <p className="prose-body">Implementation, Facilitation & Funding Support</p>
+=======
+          title={"Execution — Strategy Implementation, Facilitation & Funding Support"}
+          action={<KnowMore to="/strategy-execution" />}
+        >
+          <h3 className="text-lg font-semibold mt-1">Strategy Implementation</h3>
+          <p className="prose-body mt-2">
+            Facilitating execution through a network of trusted specialist partners, including marketing
+            specialists, sales professionals, finance experts, and investment bankers.
+          </p>
+
+          <h3 className="text-lg font-semibold mt-4">Funding Support</h3>
+          <ul className="mt-2 list-disc pl-5 space-y-1">
+            <li>Creating investor-ready pitch decks</li>
+            <li>Facilitating funding through our trusted investor network</li>
+          </ul>
+>>>>>>> master
         </ServiceBlock>
       </ServiceCatalog>
 
@@ -476,6 +680,7 @@ function Home() {
             </h2>
             <div className="mt-5 h-px w-16 bg-gold sm:mt-6 sm:w-24" />
           </Reveal>
+<<<<<<< HEAD
           <Reveal delay={0.12} className="mt-8 border border-white/10 bg-white/5 p-4 sm:mt-12 sm:p-6 md:p-10">
             <img
               src={brandLogos}
@@ -486,6 +691,48 @@ function Home() {
               className="w-full object-contain"
             />
           </Reveal>
+=======
+
+          <Reveal delay={0.12} className="mt-8 sm:mt-12">
+            <div className="overflow-hidden rounded border border-white/10 bg-white/[0.02] py-4 sm:py-5">
+              <div className="brand-marquee flex min-w-max items-center gap-5 sm:gap-7">
+                {clientLogoTrack.map((logo, index) => (
+                  <div
+                    key={`${logo}-${index}`}
+                    className="flex h-16 w-32 items-center justify-center rounded-md border border-white/5 bg-transparent px-3 py-2 sm:h-20 sm:w-40"
+                  >
+                    <img
+                      src={`/individual_logos/${logo}`}
+                      alt={`Client logo ${index + 1}`}
+                      loading="lazy"
+                      className="max-h-10 w-full object-contain sm:max-h-12"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Reveal>
+
+          <style>{`
+            @keyframes marquee {
+              from {
+                transform: translateX(0);
+              }
+              to {
+                transform: translateX(-50%);
+              }
+            }
+
+            .brand-marquee {
+              animation: marquee 28s linear infinite;
+              will-change: transform;
+            }
+
+            .brand-marquee:hover {
+              animation-play-state: paused;
+            }
+          `}</style>
+>>>>>>> master
         </div>
       </Section>
 

@@ -43,7 +43,11 @@ function About() {
       />
 
       <ServiceCatalog
+<<<<<<< HEAD
         offeringsLabel="How we work"
+=======
+        offeringsLabel=""
+>>>>>>> master
         tags={["FMCG", "Fashion", "Engineering", "Manufacturing", "Start-ups", "Enterprises"]}
         intro={
           <>
@@ -62,6 +66,7 @@ function About() {
             </p>
           </>
         }
+<<<<<<< HEAD
       >
         <ServiceBlock
           index="01"
@@ -93,6 +98,9 @@ function About() {
           </p>
         </ServiceBlock>
       </ServiceCatalog>
+=======
+      />
+>>>>>>> master
 
       <Section className="!py-14 md:!py-16" tone="muted">
         <div className="mx-auto w-full max-w-6xl">
@@ -121,6 +129,7 @@ function About() {
             </div>
           </Reveal>
 
+<<<<<<< HEAD
           <div className="pt-10 md:pt-12">
             <Reveal className="mb-8 flex items-center gap-5">
               <p className="kicker shrink-0">Team model</p>
@@ -147,6 +156,9 @@ function About() {
               />
             </div>
           </div>
+=======
+          <div className="pt-10 md:pt-12" />
+>>>>>>> master
         </div>
       </Section>
 

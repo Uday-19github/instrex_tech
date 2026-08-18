@@ -103,6 +103,11 @@ export function ServiceCatalog({
   offeringsLabel = "What we deliver",
   columns = 2,
   children,
+<<<<<<< HEAD
+=======
+  showOverviewKicker = true,
+  sectionClassName,
+>>>>>>> master
 }: {
   intro: ReactNode;
   meta?: ReactNode;
@@ -111,14 +116,26 @@ export function ServiceCatalog({
   offeringsLabel?: string;
   columns?: 2 | 3;
   children: ReactNode;
+<<<<<<< HEAD
 }) {
   return (
     <Section className="!py-12 sm:!py-14 md:!py-16">
+=======
+  showOverviewKicker?: boolean;
+  sectionClassName?: string;
+}) {
+  return (
+    <Section className={sectionClassName ?? "!py-12 sm:!py-14 md:!py-16"}>
+>>>>>>> master
       <div className="mx-auto w-full max-w-6xl">
         <Reveal className="relative grid items-start gap-8 border-b border-hairline pb-10 sm:gap-10 sm:pb-12 md:grid-cols-12 md:gap-16 md:pb-14">
           <div className="absolute top-0 left-0 h-full w-px bg-gradient-to-b from-gold via-gold/40 to-transparent md:h-[calc(100%-0.5rem)]" />
           <div className="space-y-4 pl-4 sm:space-y-5 sm:pl-5 md:col-span-7 md:pl-7">
+<<<<<<< HEAD
             <p className="kicker">Overview</p>
+=======
+            {showOverviewKicker ? <p className="kicker">Overview</p> : null}
+>>>>>>> master
             {intro}
           </div>
           <div className="space-y-4 pl-4 sm:pl-5 md:col-span-5 md:pl-0 md:pt-8">
@@ -136,10 +153,19 @@ export function ServiceCatalog({
         </Reveal>
 
         <div className="pt-8 sm:pt-10 md:pt-12">
+<<<<<<< HEAD
           <Reveal className="mb-6 flex items-center gap-4 sm:mb-8 sm:gap-5">
             <p className="kicker shrink-0">{offeringsLabel}</p>
             <span className="h-px flex-1 bg-hairline" />
           </Reveal>
+=======
+          {offeringsLabel ? (
+            <Reveal className="mb-6 flex items-center gap-4 sm:mb-8 sm:gap-5">
+              <p className="kicker shrink-0">{offeringsLabel}</p>
+              <span className="h-px flex-1 bg-hairline" />
+            </Reveal>
+          ) : null}
+>>>>>>> master
           <div
             className={`grid gap-4 sm:gap-5 md:gap-6 ${
               columns === 3 ? "sm:grid-cols-2 lg:grid-cols-3" : "sm:grid-cols-2"
@@ -249,9 +275,18 @@ export function GoldList({
   className?: string;
 }) {
   return (
+<<<<<<< HEAD
     <ul className={`space-y-2.5 ${className}`}>
       {items.map((item, i) => (
         <li key={i} className="flex gap-3.5">
+=======
+    <ul className={`space-y-3 ${className}`}>
+      {items.map((item, i) => (
+        <li
+          key={i}
+          className="flex gap-3.5 rounded-xl border border-gold/10 bg-gold/[0.03] px-3 py-2.5 shadow-[0_0_0_1px_rgba(183,139,82,0.02)]"
+        >
+>>>>>>> master
           <span className="mt-[0.55em] h-[5px] w-[5px] shrink-0 rounded-full bg-gold" />
           <span className="prose-body text-[1rem] leading-relaxed">{item}</span>
         </li>

@@ -49,6 +49,31 @@
   --color-hairline: var(--hairline);
 }
 
+<<<<<<< HEAD
+=======
+/* Logo marquee for Brands section */
+.marquee {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  animation: marquee 18s linear infinite;
+}
+.marquee img {
+  flex: 0 0 auto;
+  max-height: 3rem;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+>>>>>>> master
 :root {
   --radius: 0.25rem;
 
