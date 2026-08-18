@@ -1,11 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import insightsArt from "@/assets/art-market-research.png";
-<<<<<<< HEAD
-import { PageHeader, ServiceBlock, ServiceCatalog } from "@/components/site/Layout";
-=======
 import { PageHeader, Section } from "@/components/site/Layout";
->>>>>>> master
 
 export const Route = createFileRoute("/market-research")({
   head: () => ({
@@ -37,72 +33,6 @@ function MarketResearch() {
         imageAlt="Market research revealing growth opportunities across channels"
       />
 
-<<<<<<< HEAD
-      <ServiceCatalog
-        tags={[
-          "Qualitative Research",
-          "Quantitative Research",
-          "AI Tools-Based Research",
-          "Secondary Research",
-        ]}
-        intro={
-          <>
-            <p className="prose-body">
-              Business success in fast-changing markets depends on understanding your customers,
-              competitors, and channels better than anyone else.
-            </p>
-            <p className="prose-body">
-              We go beyond simple data collection. We deliver deep, actionable market research for
-              foods and beverages, personal care and home care, fashion and lifestyle, engineering
-              and technology, and manufacturing companies across India — uncovering growth
-              opportunities and reducing business risk at every stage of decision-making.
-            </p>
-          </>
-        }
-      >
-        <ServiceBlock
-          index="01"
-          title="Consumer Insights"
-          points={[
-            "Understand customer needs, habits, and buying behaviors",
-            "Measure brand strength and perception",
-            "Evaluate product performance and pricing strategies",
-            "Develop and test creative ideas for advertising and communication",
-            "Category-specific research for FMCG, cosmetics, and fashion brands entering new markets or launching new products",
-          ]}
-        />
-
-        <ServiceBlock
-          index="02"
-          title="Retail and Channel Insights"
-          points={[
-            "Identify and understand high-value customer segments",
-            "Optimize channel strategies for better reach and efficiency",
-            "Gain shopper insights and develop detailed store-level profiles",
-          ]}
-        />
-
-        <ServiceBlock
-          index="03"
-          title="Business and B2B Research"
-          points={[
-            "Analyze market size and forecast future growth trends",
-            "Understand business buyer needs and key vendor selection criteria",
-            "Measure customer satisfaction and loyalty levels",
-            "Study customer buying cycles and decision-making behaviors",
-          ]}
-        />
-
-        <ServiceBlock
-          index="04"
-          title="Competition Analysis"
-          points={[
-            "Understand competitors’ product strategies, marketing tactics, and operational practices",
-            "Benchmark against competitors and identify gaps that reveal a competitive advantage",
-          ]}
-        />
-      </ServiceCatalog>
-=======
       <Section className="!py-12 sm:!py-14 md:!py-16" tone="muted">
         <div className="mx-auto w-full max-w-5xl space-y-8 text-foreground">
           <div className="space-y-5 rounded-2xl border border-hairline bg-background/40 p-5 sm:p-6">
@@ -189,7 +119,6 @@ function MarketResearch() {
           </div>
         </div>
       </Section>
->>>>>>> master
     </>
   );
 }

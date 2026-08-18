@@ -39,21 +39,13 @@ function QualitativeResearch() {
 
       <Section className="!py-14 md:!py-16">
         <Story>
-<<<<<<< HEAD
-          <Chapter label="Context" title="A strong product range, stalled growth">
-=======
           <Chapter label="The Challenge">
->>>>>>> master
             <p className="prose-body">
               A HoReCa-focused F&amp;B company had a solid product range and strong market presence,
               but growth had stalled.
             </p>
             <p className="prose-body">
-<<<<<<< HEAD
-              The problem wasn’t demand. It was that management had no shared view of the business,
-=======
               The problem wasn't demand. It was that management had no shared view of the business,
->>>>>>> master
               teams worked in silos, the corporate brand lacked clarity, and product brands ran
               independently of each other, confusing customers and diluting marketing spend.
             </p>
@@ -61,21 +53,12 @@ function QualitativeResearch() {
               The core issues were structural: a blurred corporate identity, weak links between
               product brands and the parent company, inconsistent messaging across SKUs, and a sales
               culture built around discounts instead of relationships. Fixing marketing or sales in
-<<<<<<< HEAD
-              isolation wasn’t going to solve any of it.
-=======
               isolation wasn't going to solve any of it.
->>>>>>> master
             </p>
           </Chapter>
 
           <Chapter
-<<<<<<< HEAD
-            label="Research"
-            title="Listening inside and outside the business"
-=======
             label="What We Did"
->>>>>>> master
             media={handshakeImage}
             mediaAlt="Stakeholder conversation during qualitative research"
           >
@@ -95,19 +78,11 @@ function QualitativeResearch() {
             </p>
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Findings" title="Three issues, one growth plateau">
-            <p className="prose-body">Three issues came up consistently:</p>
-            <NumberList
-              items={[
-                "Product stories didn’t speak to the real problems chefs faced in their kitchens.",
-=======
           <Chapter label="What We Found">
             <p className="prose-body">Three issues came up consistently:</p>
             <GoldList
               items={[
                 "Product stories didn't speak to the real problems chefs faced in their kitchens.",
->>>>>>> master
                 "Sales leaned on discounts instead of building partnerships, which capped loyalty and wallet share.",
                 "And brand visuals and messaging were inconsistent enough to weaken trust and recognition.",
               ]}
@@ -118,15 +93,9 @@ function QualitativeResearch() {
             </p>
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Recommendations" title="Three connected programs">
-            <p className="prose-body">We built three connected programs:</p>
-            <NumberList
-=======
           <Chapter label="What We Recommended">
             <p className="prose-body">We built three connected programs:</p>
             <GoldList
->>>>>>> master
               items={[
                 "First, a product and packaging plan: reactivate underperforming SKUs with region-specific plans, align new products with actual HoReCa needs, and fix packaging and launch consistency.",
                 "Second, a sales shift: move from transactional selling to relationship-led selling, backed by training, clearer guidelines, and real targets.",
@@ -135,11 +104,7 @@ function QualitativeResearch() {
             />
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Outcome" title="Alignment first, then growth">
-=======
           <Chapter label="The Result">
->>>>>>> master
             <p className="prose-body">
               Leadership got behind a single roadmap instead of separate fixes. SKU performance
               improved, customer relationships got stronger, and brand recall picked up. The company

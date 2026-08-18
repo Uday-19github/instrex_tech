@@ -49,8 +49,6 @@
   --color-hairline: var(--hairline);
 }
 
-<<<<<<< HEAD
-=======
 /* Logo marquee for Brands section */
 .marquee {
   display: flex;
@@ -73,7 +71,6 @@
 }
 
 
->>>>>>> master
 :root {
   --radius: 0.25rem;
 

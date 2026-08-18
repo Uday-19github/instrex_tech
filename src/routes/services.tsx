@@ -54,20 +54,6 @@ function Services() {
         image={insightsArt}
         imageAlt="A lens held over a city grid, revealing market data points"
       >
-<<<<<<< HEAD
-        <GoldList
-          items={[
-            "Consumer needs and preference mapping",
-            "Brand equity, positioning, and performance analysis",
-            "Sales and distribution channel insights",
-            "Business and B2B research",
-            "Competitor benchmarking and evaluation",
-          ]}
-        />
-        <p className="font-sans text-[0.85rem] leading-relaxed font-semibold text-gold">
-          Qualitative Research | Quantitative Research | AI Tools-Based Research | Secondary Research
-        </p>
-=======
         <div className="rounded-2xl border border-hairline bg-background/40 p-4 sm:p-5">
           <GoldList
             items={[
@@ -84,7 +70,6 @@ function Services() {
             Qualitative Research | Quantitative Research | AI Tools-Based Research | Secondary Research
           </p>
         </div>
->>>>>>> master
         <KnowMore to="/market-research" />
       </FeatureBand>
 
@@ -96,20 +81,6 @@ function Services() {
         flip
         tone="ink"
       >
-<<<<<<< HEAD
-        <GoldList
-          items={[
-            "Business modelling and growth blueprint for sustained value creation",
-            "Go to market strategy",
-            "Mid-term and long-term financial planning",
-            "Market and financial feasibility for new ventures",
-          ]}
-        />
-        <div className="space-y-1.5">
-          <p className="prose-body">Product and pricing strategy</p>
-          <p className="prose-body">Sales and distribution planning</p>
-          <p className="prose-body">Brand strategy and marketing communication planning</p>
-=======
         <div className="rounded-2xl border border-hairline bg-ink/40 p-4 sm:p-5">
           <GoldList
             items={[
@@ -126,7 +97,6 @@ function Services() {
             <p className="prose-body">Sales and distribution planning</p>
             <p className="prose-body">Brand strategy and marketing communication planning</p>
           </div>
->>>>>>> master
         </div>
         <KnowMore to="/business-strategy" />
       </FeatureBand>
@@ -137,25 +107,6 @@ function Services() {
         image={executionArt}
         imageAlt="Hands assembling gears over a city blueprint"
       >
-<<<<<<< HEAD
-        <div>
-          <p className="font-sans text-sm font-semibold">Strategy Implementation</p>
-          <p className="prose-body mt-3">
-            Facilitating execution through a network of trusted specialist partners, including
-            marketing specialists, sales professionals, finance experts, and investment bankers.
-          </p>
-        </div>
-        <div>
-          <p className="font-sans text-sm font-semibold">Funding Support</p>
-          <p className="prose-body mt-3">Connecting ambitious businesses with the right investors.</p>
-          <GoldList
-            className="mt-4"
-            items={[
-              "Creating investor-ready pitch decks",
-              "Facilitating funding through our trusted investor network",
-            ]}
-          />
-=======
         <div className="rounded-2xl border border-hairline bg-background/40 p-4 sm:p-5">
           <div>
             <p className="font-sans text-sm font-semibold">Strategy Implementation</p>
@@ -177,7 +128,6 @@ function Services() {
               ]}
             />
           </div>
->>>>>>> master
         </div>
         <KnowMore to="/strategy-execution" />
       </FeatureBand>

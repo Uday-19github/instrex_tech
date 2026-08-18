@@ -38,20 +38,12 @@ function FinancialAnalysis() {
 
       <Section className="!py-14 md:!py-16">
         <Story>
-<<<<<<< HEAD
-          <Chapter label="Context" title="Build in India, or import from China?">
-=======
           <Chapter label="The Challenge">
->>>>>>> master
             <p className="prose-body">
               An automotive OEM needed to supply on-board CNG cylinders for its vehicles and had to
               decide how to source them. Should it build a manufacturing plant in India, or import
               finished cylinders from China? The decision had to work against a fixed target selling
-<<<<<<< HEAD
-              price, so cost efficiency wasn’t optional, it was the whole question.
-=======
               price, so cost efficiency wasn't optional, it was the whole question.
->>>>>>> master
             </p>
             <p className="prose-body">
               We needed to assess whether manufacturing in India made financial sense, compare that
@@ -60,11 +52,7 @@ function FinancialAnalysis() {
             </p>
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Research" title="A structured Make vs. Buy model">
-=======
           <Chapter label="What We Did">
->>>>>>> master
             <p className="prose-body">
               We built a structured Make vs. Buy model comparing two scenarios at the same target
               selling price: setting up a plant in India, or importing finished cylinders from China.
@@ -84,16 +72,11 @@ function FinancialAnalysis() {
             />
             <p className="prose-body">
               On the operating side, we modeled variable costs like raw materials, consumables, and
-<<<<<<< HEAD
-              utilities, and fixed costs like staff, admin, and compliance. For the import route, we
-              also factored in freight, customs duty, port charges, and handling.
-=======
               utilities, and fixed costs like staff, admin, and compliance.
             </p>
             <p className="prose-body">
               For the import route, we also factored in freight, customs duty, port charges, and
               handling.
->>>>>>> master
             </p>
             <p className="prose-body">To get the true cost per cylinder, we included:</p>
             <GoldList
@@ -110,15 +93,9 @@ function FinancialAnalysis() {
             </p>
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Findings" title="Day-one manufacturing wasn’t viable">
-            <p className="prose-body">
-              Manufacturing in India from day one wasn’t financially viable. The learning curve alone,
-=======
           <Chapter label="What We Found">
             <p className="prose-body">
               Manufacturing in India from day one wasn't financially viable. The learning curve alone,
->>>>>>> master
               getting to regulatory compliance and manufacturing precision, could take up to a year.
             </p>
             <p className="prose-body">
@@ -128,11 +105,7 @@ function FinancialAnalysis() {
             </p>
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Recommendations" title="A two-stage approach">
-=======
           <Chapter label="What We Recommended">
->>>>>>> master
             <NumberList
               items={[
                 "Stage one: import and stabilize. Bring in cylinders from certified Chinese suppliers, get PESO certification through one or two partners, start supplying the OEM with minimal upfront investment, and build up operational and market experience.",
@@ -141,15 +114,9 @@ function FinancialAnalysis() {
             />
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Outcome" title="Enter without the premature bet">
-            <p className="prose-body">
-              The OEM got a practical, low-risk way into the market, one that didn’t require a big
-=======
           <Chapter label="The Result">
             <p className="prose-body">
               The OEM got a practical, low-risk way into the market, one that didn't require a big
->>>>>>> master
               upfront bet on manufacturing before the business case was actually proven.
             </p>
           </Chapter>

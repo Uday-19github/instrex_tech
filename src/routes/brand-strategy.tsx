@@ -34,63 +34,24 @@ function BrandStrategy() {
 
       <Section className="!py-14 md:!py-16">
         <Story>
-<<<<<<< HEAD
-          <Chapter label="Context" title="Premium without losing credibility">
-=======
           <Chapter label="The Challenge">
->>>>>>> master
             <p className="prose-body">
               A new cosmetics brand built on natural, honest ingredients wanted to launch as premium
               to luxury. The hard part was doing that without losing what made it credible in the
               first place.
             </p>
             <p className="prose-body">
-<<<<<<< HEAD
-              This wasn’t a logo and color palette job. The brand needed a strategic identity that
-              could justify premium pricing, appeal to consumers who actually know what they’re
-=======
               This wasn't a logo and color palette job. The brand needed a strategic identity that
               could justify premium pricing, appeal to consumers who actually know what they're
->>>>>>> master
               buying, and still feel true to its natural roots.
             </p>
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Research" title="The 6-Dimension Brand Identity Model">
-=======
           <Chapter label="What We Did">
->>>>>>> master
             <p className="prose-body">
               We used our 6-Dimension Brand Identity Model to define the brand strategically before
               any creative work started.
             </p>
-<<<<<<< HEAD
-            <NumberList
-              items={[
-                <>
-                  <strong>Culture</strong> — the brand’s belief system, origin story, and worldview
-                </>,
-                <>
-                  <strong>Reflection</strong> — who the ideal customer really is, beyond age and
-                  income, their aspirations and lifestyle
-                </>,
-                <>
-                  <strong>Competence</strong> — the real strengths that back up a premium claim
-                </>,
-                <>
-                  <strong>Personality</strong> — how the brand talks and behaves, its tone and
-                  attitude
-                </>,
-                <>
-                  <strong>Relationship</strong> — how it connects with people, emotionally and
-                  practically
-                </>,
-                <>
-                  <strong>Self-Image</strong> — how people want to see themselves when they use it,
-                  which matters a lot for premium appeal
-                </>,
-=======
             <GoldList
               items={[
                 "Culture: the brand's belief system, origin story, and worldview",
@@ -107,54 +68,23 @@ function BrandStrategy() {
                 "Brand Essence: its core purpose and values, the base for everything else",
                 "Brand Positioning: the specific space it owns in the market and why",
                 "Brand Physique: how it actually looks and sounds, colors, typography, imagery, tone of voice, all tied to premium and natural cues",
->>>>>>> master
               ]}
             />
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Findings" title="Three foundations for the brand">
-            <p className="prose-body">
-              From these six dimensions, we built three foundations for the brand:
-            </p>
-            <NumberList
-              items={[
-                <>
-                  <strong>Brand Essence</strong> — its core purpose and values, the base for
-                  everything else
-                </>,
-                <>
-                  <strong>Brand Positioning</strong> — the specific space it owns in the market and
-                  why
-                </>,
-                <>
-                  <strong>Brand Physique</strong> — how it actually looks and sounds, colors,
-                  typography, imagery, tone of voice, all tied to premium and natural cues
-                </>,
-              ]}
-            />
-          </Chapter>
-
-          <Chapter label="Recommendations" title="One Brand Identity Guidebook">
-=======
           <Chapter label="What We Delivered">
->>>>>>> master
             <p className="prose-body">
               A full Brand Identity Guidebook covering the strategic direction, the visual and verbal
               identity, and the standards to keep everything consistent as the brand grows. This
               became the single reference point for the launch team and everyone working on the brand
               after.
             </p>
-<<<<<<< HEAD
-            <p className="prose-body">The identity system shaped decisions well beyond marketing. It guided:</p>
-=======
           </Chapter>
 
           <Chapter label="The Impact">
             <p className="prose-body">
               The identity system shaped decisions well beyond marketing. It guided:
             </p>
->>>>>>> master
             <GoldList
               items={[
                 "Product development and formulation choices",
@@ -165,11 +95,7 @@ function BrandStrategy() {
             />
           </Chapter>
 
-<<<<<<< HEAD
-          <Chapter label="Outcome" title="A foundation that could grow">
-=======
           <Chapter label="The Result">
->>>>>>> master
             <p className="prose-body">
               The brand launched with a credible, premium identity that stayed rooted in its natural
               story. Because the creative work was grounded in real strategy first, the brand had

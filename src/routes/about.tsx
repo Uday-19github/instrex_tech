@@ -43,11 +43,7 @@ function About() {
       />
 
       <ServiceCatalog
-<<<<<<< HEAD
-        offeringsLabel="How we work"
-=======
         offeringsLabel=""
->>>>>>> master
         tags={["FMCG", "Fashion", "Engineering", "Manufacturing", "Start-ups", "Enterprises"]}
         intro={
           <>
@@ -66,41 +62,7 @@ function About() {
             </p>
           </>
         }
-<<<<<<< HEAD
-      >
-        <ServiceBlock
-          index="01"
-          title="Insight, not instinct"
-          points={[
-            "Guide every strategic move with facts, data, and market understanding",
-            "Build decisions on research-backed clarity rather than assumptions",
-            "Focus on sustainable success across changing market conditions",
-          ]}
-        >
-          <p className="prose-body">
-            Sustainable business success is built on insight — not instinct. That principle shapes
-            how we advise every engagement.
-          </p>
-        </ServiceBlock>
-
-        <ServiceBlock
-          index="02"
-          title="Decisions that reduce risk"
-          points={[
-            "Uncover growth opportunities with clear market evidence",
-            "Reduce business risk before capital and resources are committed",
-            "Support leaders with well-informed, actionable recommendations",
-          ]}
-        >
-          <p className="prose-body">
-            We help leaders move with confidence — whether the work is planning, go-to-market, brand,
-            research, or financial analysis.
-          </p>
-        </ServiceBlock>
-      </ServiceCatalog>
-=======
       />
->>>>>>> master
 
       <Section className="!py-14 md:!py-16" tone="muted">
         <div className="mx-auto w-full max-w-6xl">
@@ -129,36 +91,7 @@ function About() {
             </div>
           </Reveal>
 
-<<<<<<< HEAD
-          <div className="pt-10 md:pt-12">
-            <Reveal className="mb-8 flex items-center gap-5">
-              <p className="kicker shrink-0">Team model</p>
-              <span className="h-px flex-1 bg-hairline" />
-            </Reveal>
-            <div className="grid gap-5 md:grid-cols-2 md:gap-6">
-              <ServiceBlock
-                index="01"
-                title="Senior specialist network"
-                points={[
-                  "Senior experts across Marketing, Sales, Finance, Supply Chain, IT, and Operations",
-                  "Most have held CXO or business head roles in reputed organizations",
-                  "Depth of experience applied directly to client challenges",
-                ]}
-              />
-              <ServiceBlock
-                index="02"
-                title="Project-fit staffing"
-                points={[
-                  "Team members are selected based on the expertise each project needs",
-                  "Clients get relevant specialists — not a stretched generalist bench",
-                  "Direct access to the experience that moves the work forward",
-                ]}
-              />
-            </div>
-          </div>
-=======
           <div className="pt-10 md:pt-12" />
->>>>>>> master
         </div>
       </Section>
 
